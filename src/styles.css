@@ -60,6 +60,11 @@
     min-height: 15em;
 }
 
+/* SillyTavern shows line breaks as blocks, which makes empty lines collapse in Firefox */
+#notebookPanel .ql-editor br {
+    display: revert;
+}
+
 #notebookPanel .ql-editor.ql-blank::before {
     color: unset;
     font-family: inherit;
